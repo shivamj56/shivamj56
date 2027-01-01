@@ -20,7 +20,7 @@
 <br/>
 
 <p align="center"><b>Shivam Anil Jha</b> · AI architect &amp; full-stack developer · Mumbai, India<br/>
-Co-founder of <a href="https://sqaron.dev/">Sqaron Technologies</a> · building <a href="https://nexera-ai-xi.vercel.app/">NexeraAI</a>, <a href="https://clonix-tau.vercel.app/">Clonix</a> and <a href="https://github.com/shivamj56/orbit-os">Orbit OS</a> · <a href="https://shivamjha.dev/">portfolio</a></p>
+<b>Founder of <a href="https://bills.shivamjha.dev/">Bills</a></b>, the bill reminder app · co-founder of <a href="https://sqaron.dev/">Sqaron Technologies</a> · building <a href="https://nexera-ai-xi.vercel.app/">NexeraAI</a>, <a href="https://clonix-tau.vercel.app/">Clonix</a> and <a href="https://github.com/shivamj56/orbit-os">Orbit OS</a> · <a href="https://shivamjha.dev/">portfolio</a></p>
 
 <!-- ── TOP NAV (clickable anchor tabs) ── -->
 <a href="#system"><img src="https://img.shields.io/badge/-%5B%20SYSTEM%20%5D-ADC6FF?style=for-the-badge&labelColor=10131B" alt="SYSTEM"/></a>
@@ -100,9 +100,11 @@ Co-founder of <a href="https://sqaron.dev/">Sqaron Technologies</a> · building 
 <img src="https://img.shields.io/badge/OPTIONS%20%26%20FINTECH-ADC6FF?style=flat-square&labelColor=10131B" alt="fintech"/>
 </div>
 
-<p align="center">🚀 <b>My products:</b> <a href="https://nexera-ai-xi.vercel.app/"><b>NexeraAI</b></a> (AI career platform) · <a href="https://clonix-tau.vercel.app/"><b>Clonix</b></a> (website design intelligence for AI code editors) · <a href="https://github.com/shivamj56/orbit-os"><b>Orbit OS</b></a> (open-source smart TV app) · <a href="https://shivamjha.dev/#work">all my work</a></p>
+<p align="center">🚀 <b>My products:</b> <a href="https://bills.shivamjha.dev/"><b>Bills</b></a> (bill reminder and subscription tracker for Android) · <a href="https://nexera-ai-xi.vercel.app/"><b>NexeraAI</b></a> (AI career platform) · <a href="https://clonix-tau.vercel.app/"><b>Clonix</b></a> (website design intelligence for AI code editors) · <a href="https://github.com/shivamj56/orbit-os"><b>Orbit OS</b></a> (open-source smart TV app) · <a href="https://shivamjha.dev/#work">all my work</a></p>
 
-<p align="center">📺 <b>Latest launch:</b> <a href="https://github.com/shivamj56/orbit-os"><b>Orbit OS</b></a>, a free smart TV remote and setup app for Google TV and Android TV, now <b>open source (GPL-3.0)</b> and on <a href="https://play.google.com/store/apps/details?id=dev.shiv.orbit">Google Play</a> · <a href="https://github.com/shivamj56/orbit-os">⭐ star the code</a></p>
+<p align="center">🧾 <b>Latest launch:</b> <a href="https://github.com/shivamj56/bills"><b>Bills</b></a> finds the services your code pays for, rings before each bill and opens the page where you pay. No account, no server, on <a href="https://play.google.com/store/apps/details?id=dev.shiv.bills">Google Play</a> · <a href="https://bills.shivamjha.dev/github/">try it on any public repo</a></p>
+
+<p align="center">📺 <b>And:</b> <a href="https://github.com/shivamj56/orbit-os"><b>Orbit OS</b></a>, a free smart TV remote and setup app for Google TV and Android TV, now <b>open source (GPL-3.0)</b> and on <a href="https://play.google.com/store/apps/details?id=dev.shiv.orbit">Google Play</a> · <a href="https://github.com/shivamj56/orbit-os">⭐ star the code</a></p>
 
 <details>
 <summary><b>▸ Currently building</b></summary>
